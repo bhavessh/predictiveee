@@ -1,0 +1,160 @@
+{
+  "sources": [
+    {
+      "name": "Delhi Govt notifications",
+      "type": "html",
+      "url": "https://delhi.gov.in/notice-board/notifications",
+      "weight": 1.0,
+      "city": "NCR",
+      "selector": "a[href*='/sites/default/files/notifications/']",
+      "limit": 200
+    },
+    {
+      "name": "MCG Gurugram portal",
+      "type": "html",
+      "url": "https://mcg.gov.in/",
+      "weight": 0.9,
+      "city": "NCR",
+      "zone": "Gurugram",
+      "selector": "a[href*='/assets/notifications/'], a[href*='NotificationDocuments'], a[href*='/PDF/']",
+      "limit": 150
+    },
+    {
+      "name": "Noida Authority portal",
+      "type": "html",
+      "url": "https://www.noidaauthorityonline.in/",
+      "weight": 0.9,
+      "city": "NCR",
+      "zone": "Noida",
+      "selector": "a[href*='tender'], a[href*='Tender'], a[href*='notice'], a[href*='Notice'], a[href$='.pdf']",
+      "limit": 150
+    },
+    {
+      "name": "Uttar Pradesh eProcurement",
+      "type": "html",
+      "url": "https://etender.up.nic.in/nicgep/app",
+      "weight": 0.5,
+      "city": "NCR",
+      "selector": "table a[href*='tender'], table a[href*='Tender']",
+      "limit": 200
+    },
+    {
+      "name": "Greater Noida Authority portal",
+      "type": "html",
+      "url": "https://www.greaternoidaauthority.in/",
+      "weight": 0.9,
+      "city": "NCR",
+      "selector": "a[href*='tender'], a[href*='Tender'], a[href*='notice'], a[href*='Notice'], a[href$='.pdf']",
+      "limit": 150
+    },
+    {
+      "name": "MCF Faridabad portal",
+      "type": "html",
+      "url": "https://www.mcfbd.gov.in/",
+      "weight": 0.9,
+      "city": "NCR",
+      "zone": "Faridabad",
+      "selector": "a[href*='tender'], a[href*='Tender'], a[href*='notice'], a[href*='Notice'], a[href$='.pdf']",
+      "limit": 150
+    },
+    {
+      "name": "Haryana eProcurement",
+      "type": "html",
+      "url": "https://etenders.hry.nic.in/nicgep/app",
+      "weight": 0.5,
+      "city": "NCR",
+      "selector": "table a[href*='tender'], table a[href*='Tender']",
+      "limit": 200
+    },
+    {
+      "name": "Central eProcurement (CPPP)",
+      "type": "html",
+      "url": "https://eprocure.gov.in/eprocure/app",
+      "weight": 0.6,
+      "city": "NCR",
+      "selector": "table a[href*='tender'], table a[href*='Tender']",
+      "limit": 200
+    },
+    {
+      "name": "JMC Jaipur tenders",
+      "type": "html",
+      "url": "https://jaipurmc.org/Presentation/Others/JTender.aspx",
+      "weight": 1.0,
+      "city": "Jaipur",
+      "selector": "table a[href*='Download'], table a[href*='download'], table a[href$='.pdf']",
+      "limit": 200
+    },
+    {
+      "name": "JDA Jaipur portal",
+      "type": "html",
+      "url": "https://jda.rajasthan.gov.in/",
+      "weight": 0.9,
+      "city": "Jaipur",
+      "selector": "a[href*='jdaservice.rajasthan.gov.in/pdf'], a[href$='.pdf']",
+      "limit": 150
+    },
+    {
+      "name": "Rajasthan eProcurement",
+      "type": "html",
+      "url": "https://eproc.rajasthan.gov.in/nicgep/app",
+      "weight": 0.6,
+      "city": "Jaipur",
+      "selector": "table a[href*='tender'], table a[href*='Tender']",
+      "limit": 200
+    },
+    {
+      "name": "PMC Pune news",
+      "type": "html",
+      "url": "https://www.pmc.gov.in/news",
+      "weight": 0.8,
+      "city": "Pune",
+      "selector": "a[href^='/news/'], a[href*='/news/']",
+      "limit": 150
+    },
+    {
+      "name": "PCMC Pune tenders",
+      "type": "html",
+      "url": "https://www.pcmcindia.gov.in/tenders",
+      "weight": 1.0,
+      "city": "Pune",
+      "selector": "a[href*='tender'], a[href*='Tender'], a[href$='.pdf']",
+      "limit": 200
+    },
+    {
+      "name": "Maharashtra eProcurement",
+      "type": "html",
+      "url": "https://mahatenders.gov.in/nicgep/app",
+      "weight": 0.6,
+      "city": "Pune",
+      "selector": "table a[href*='tender'], table a[href*='Tender']",
+      "limit": 200
+    },
+    {
+      "name": "GHMC Hyderabad tenders",
+      "type": "html",
+      "url": "https://ghmc.gov.in/Tenderspage.aspx",
+      "weight": 1.0,
+      "city": "Hyderabad",
+      "selector": "table a[href*='Download'], table a[href*='download'], table a[href$='.pdf']",
+      "limit": 200
+    },
+    {
+      "name": "HMDA Hyderabad portal",
+      "type": "html",
+      "url": "https://www.hmda.gov.in/tenders/",
+      "weight": 0.8,
+      "city": "Hyderabad",
+      "selector": "a[href*='tender'], a[href*='Tender'], a[href$='.pdf']",
+      "limit": 150
+    },
+    {
+      "name": "Telangana eProcurement",
+      "type": "html",
+      "url": "https://tender.telangana.gov.in/login.html",
+      "weight": 0.6,
+      "city": "Hyderabad",
+      "selector": "a[href*='tender'], a[href*='Tender']",
+      "limit": 200
+    }
+  ]
+}

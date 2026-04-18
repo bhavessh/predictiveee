@@ -1,0 +1,17 @@
+city,zone,listing_count,price_ready,price_under_construction,rental_absorption
+NCR,Gurugram,86,9800,8200,72
+NCR,Noida,64,7500,6900,63
+NCR,Dwarka,52,7300,6600,58
+NCR,Faridabad,44,6100,5600,55
+Jaipur,Vaishali Nagar,38,6200,5400,61
+Jaipur,Mansarovar,46,5900,5200,57
+Jaipur,Jagatpura,33,5600,5000,52
+Jaipur,Tonk Road,29,5800,5100,54
+Pune,Hinjawadi,88,8900,7600,74
+Pune,Wakad,71,8200,7000,69
+Pune,Kharadi,66,8600,7400,71
+Pune,Baner,58,8400,7200,66
+Hyderabad,Gachibowli,83,9200,7900,76
+Hyderabad,Kondapur,69,8600,7400,70
+Hyderabad,Kompally,41,6500,5700,59
+Hyderabad,Uppal,37,6200,5400,56

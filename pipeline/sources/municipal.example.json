@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "title": "Metro extension tender for Gachibowli",
+      "description": "New transport hub and utility upgrades announced.",
+      "city": "Hyderabad",
+      "zone": "Gachibowli"
+    },
+    {
+      "title": "Road widening project in Hinjawadi",
+      "description": "Drainage and sewage expansion included.",
+      "city": "Pune",
+      "zone": "Hinjawadi"
+    },
+    {
+      "title": "Water supply upgrade for Vaishali Nagar",
+      "description": "Utility project to support new residential growth.",
+      "city": "Jaipur",
+      "zone": "Vaishali Nagar"
+    }
+  ]
+}
