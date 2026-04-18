@@ -1,7 +1,28 @@
-import { useEffect, useState } from "react";
+import L from "leaflet";
+import "leaflet.heat";
+import "leaflet/dist/leaflet.css";
+import { useEffect, useMemo, useState } from "react";
+import { MapContainer, TileLayer, useMap } from "react-leaflet";
 import { fetchZones } from "./api";
 
 const CITIES = ["NCR", "Jaipur", "Pune", "Hyderabad"];
+const DEFAULT_CENTER = [28.6139, 77.209];
+const DEFAULT_ZOOM = 10;
+
+function HeatLayer({ points }) {
+  const map = useMap();
+
+  useEffect(() => {
+    if (!map || points.length === 0 || !L.heatLayer) return undefined;
+    const layer = L.heatLayer(points, { radius: 60, blur: 30, maxZoom: 12 });
+    layer.addTo(map);
+    return () => {
+      map.removeLayer(layer);
+    };
+  }, [map, points]);
+
+  return null;
+}
 
 export default function App() {
   const [city, setCity] = useState(CITIES[0]);
@@ -23,6 +44,25 @@ export default function App() {
     };
   }, [city]);
 
+  const heatPoints = useMemo(() => {
+    if (!zones.length) return [];
+    const maxScore = Math.max(...zones.map((z) => z.score)) || 1;
+    return zones.map((z) => [z.geo.lat, z.geo.lng, z.score / maxScore]);
+  }, [zones]);
+
+  const mapCenter = useMemo(() => {
+    if (!zones.length) return DEFAULT_CENTER;
+    const sum = zones.reduce(
+      (acc, z) => {
+        acc.lat += z.geo.lat;
+        acc.lng += z.geo.lng;
+        return acc;
+      },
+      { lat: 0, lng: 0 }
+    );
+    return [sum.lat / zones.length, sum.lng / zones.length];
+  }, [zones]);
+
   return (
     <div className="page">
       <header className="hero">
@@ -43,6 +83,16 @@ export default function App() {
         </label>
 
         {error && <div className="error">{error}</div>}
+
+        <div className="map">
+          <MapContainer center={mapCenter} zoom={DEFAULT_ZOOM} scrollWheelZoom>
+            <TileLayer
+              attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
+              url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
+            />
+            <HeatLayer points={heatPoints} />
+          </MapContainer>
+        </div>
 
         <div className="grid">
           {zones.map((z) => (

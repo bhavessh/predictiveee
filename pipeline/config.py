@@ -1,7 +1,7 @@
 import os
 from datetime import date
 
-API_BASE_URL = os.getenv("API_BASE_URL", "http://localhost:4000")
+API_BASE_URL = os.getenv("https://predictiveee.onrender.com", "http://localhost:4000")
 RUN_DATE = os.getenv("RUN_DATE", str(date.today()))
 
 MUNICIPAL_SOURCE_TYPE = os.getenv("MUNICIPAL_SOURCE_TYPE", "mock")

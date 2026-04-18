@@ -5,7 +5,7 @@ import pydeck as pdk
 import requests
 import streamlit as st
 
-API_BASE_URL = os.getenv("API_BASE_URL", "http://localhost:4000")
+API_BASE_URL = os.getenv("https://predictiveee.onrender.com", "http://localhost:4000")
 CITIES = ["NCR", "Jaipur", "Pune", "Hyderabad"]
 
 st.set_page_config(page_title="Growth Velocity", layout="wide")
